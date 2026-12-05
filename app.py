@@ -60,7 +60,7 @@ for i in range(liczba_platkow):
     rysuj_kolo(x, y, promien, bialy)
 
 # Śnieg na ziemi
-ysuj_prostokat(0, 0, 10, 1.2, bialy)
+rysuj_prostokat(0, 0, 10, 1.2, bialy)
 
 # --- Worek prezentów zależny od zachowania studentów ---
 if czy_grzeczni == "Tak, bardzo!":
